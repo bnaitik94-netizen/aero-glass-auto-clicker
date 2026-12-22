@@ -1,0 +1,4 @@
+# Aero Glass Auto Clicker — Python Dependencies
+# Tested on Python 3.13 (Windows 10/11)
+Pillow>=10.0.0
+pynput>=1.7.6

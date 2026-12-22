@@ -1,0 +1,12 @@
+[project]
+name = "aero-glass-auto-clicker"
+version = "1.0.0"
+description = "High-precision Windows 11 Liquid Glass auto clicker with Win32 SendInput, kernel timers, click-through target HUD, and F6 global hotkey."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Naitik Bobade" }]
+dependencies = [
+    "Pillow>=10.0.0",
+    "pynput>=1.7.6",
+]

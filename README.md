@@ -51,7 +51,7 @@ Double-click **`START.bat`**. It checks/installs `pillow` and `pynput` automatic
 
 ### Manual Run
 ```bash
-pip install pillow pynput
+pip install -r requirements.txt
 python aero_glass_compact.py
 ```
 
